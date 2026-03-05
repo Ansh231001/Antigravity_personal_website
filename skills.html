@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Tech Stack &amp; Skills Breakdown</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#195de6",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .skill-glow:hover {
+            box-shadow: 0 0 15px rgba(25, 93, 230, 0.3);
+            border-color: rgba(25, 93, 230, 0.5);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+        <header
+            class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 border-b border-slate-200 dark:border-slate-800 justify-between">
+            <div class="flex items-center gap-3">
+                <div class="text-primary flex size-10 items-center justify-center rounded-lg bg-primary/10">
+                    <span class="material-symbols-outlined">terminal</span>
+                </div>
+                <div>
+                    <h1 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight">Stack
+                        &amp; Skills</h1>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Backend Specialist</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2">
+                <button
+                    class="flex size-10 cursor-pointer items-center justify-center rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                    <span class="material-symbols-outlined">search</span>
+                </button>
+                <button
+                    class="flex size-10 cursor-pointer items-center justify-center rounded-lg bg-primary text-white">
+                    <span class="material-symbols-outlined">share</span>
+                </button>
+            </div>
+        </header>
+        <main class="flex-1 px-4 pb-24 pt-6 space-y-8">
+            <section>
+                <div class="flex items-center gap-2 mb-4">
+                    <span class="material-symbols-outlined text-primary">code</span>
+                    <h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Languages</h2>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <div
+                        class="skill-glow flex h-10 items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 pl-3 pr-4 transition-all">
+                        <span class="material-symbols-outlined text-blue-400 text-[20px]">terminal</span>
+                        <p class="text-sm font-medium">Python</p>
+                    </div>
+                    <div
+                        class="skill-glow flex h-10 items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 pl-3 pr-4 transition-all">
+                        <span class="material-symbols-outlined text-yellow-500 text-[20px]">javascript</span>
+                        <p class="text-sm font-medium">Javascript</p>
+                    </div>
+                    <div
+                        class="skill-glow flex h-10 items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 pl-3 pr-4 transition-all">
+                        <span class="material-symbols-outlined text-blue-600 text-[20px]">settings_ethernet</span>
+                        <p class="text-sm font-medium">C++</p>
+                    </div>
+                    <div
+                        class="skill-glow flex h-10 items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 pl-3 pr-4 transition-all">
+                        <span class="material-symbols-outlined text-orange-500 text-[20px]">html</span>
+                        <p class="text-sm font-medium">HTML</p>
+                    </div>
+                    <div
+                        class="skill-glow flex h-10 items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 pl-3 pr-4 transition-all">
+                        <span class="material-symbols-outlined text-blue-500 text-[20px]">css</span>
+                        <p class="text-sm font-medium">CSS</p>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <div class="flex items-center gap-2 mb-4">
+                    <span class="material-symbols-outlined text-primary">layers</span>
+                    <h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Frameworks &amp;
+                        Architectures</h2>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div
+                        class="flex flex-col gap-1 p-3 rounded-xl bg-slate-100 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800">
+                        <span class="text-primary font-bold text-xs uppercase tracking-wider">FastAPI</span>
+                        <p class="text-sm font-medium">High performance API</p>
+                    </div>
+                    <div
+                        class="flex flex-col gap-1 p-3 rounded-xl bg-slate-100 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800">
+                        <span class="text-primary font-bold text-xs uppercase tracking-wider">React</span>
+                        <p class="text-sm font-medium">UI Library</p>
+                    </div>
+                    <div
+                        class="flex flex-col gap-1 p-3 rounded-xl bg-slate-100 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800">
+                        <span class="text-primary font-bold text-xs uppercase tracking-wider">LangChain</span>
+                        <p class="text-sm font-medium">LLM Orchestration</p>
+                    </div>
+                    <div
+                        class="flex flex-col gap-1 p-3 rounded-xl bg-slate-100 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800">
+                        <span class="text-primary font-bold text-xs uppercase tracking-wider">Node.js</span>
+                        <p class="text-sm font-medium">Runtime</p>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-2 mt-3">
+                    <span
+                        class="px-3 py-1 bg-slate-200 dark:bg-slate-800 rounded-full text-xs font-medium">Express</span>
+                    <span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 rounded-full text-xs font-medium">Flask</span>
+                    <span
+                        class="px-3 py-1 bg-slate-200 dark:bg-slate-800 rounded-full text-xs font-medium">Coroutines</span>
+                    <span
+                        class="px-3 py-1 bg-slate-200 dark:bg-slate-800 rounded-full text-xs font-medium">REST-API's</span>
+                    <span
+                        class="px-3 py-1 bg-slate-200 dark:bg-slate-800 rounded-full text-xs font-medium">Puppeteer</span>
+                    <span
+                        class="px-3 py-1 bg-slate-200 dark:bg-slate-800 rounded-full text-xs font-medium">LangGraphs</span>
+                </div>
+            </section>
+            <section>
+                <div class="flex items-center gap-2 mb-4">
+                    <span class="material-symbols-outlined text-primary">database</span>
+                    <h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Databases &amp; ORM
+                    </h2>
+                </div>
+                <div class="space-y-3">
+                    <div
+                        class="flex items-center justify-between p-4 rounded-xl bg-gradient-to-r from-primary/10 to-transparent border border-primary/20">
+                        <div class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary">storage</span>
+                            <div>
+                                <p class="text-sm font-bold">Postgres</p>
+                                <p class="text-xs text-slate-500">Relational Primary</p>
+                            </div>
+                        </div>
+                        <div class="h-1.5 w-16 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+                            <div class="h-full bg-primary w-[90%]"></div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-2">
+                        <div
+                            class="p-3 text-center rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-800">
+                            <p class="text-xs font-bold">MySQL</p>
+                        </div>
+                        <div
+                            class="p-3 text-center rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-800">
+                            <p class="text-xs font-bold">MongoDB</p>
+                        </div>
+                        <div
+                            class="p-3 text-center rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-800">
+                            <p class="text-xs font-bold">SQLAlchemy</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <div class="flex items-center gap-2 mb-4">
+                    <span class="material-symbols-outlined text-primary">build</span>
+                    <h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Tools &amp;
+                        Libraries</h2>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="space-y-2">
+                        <p class="text-xs font-bold text-slate-400 uppercase ml-1">Tools</p>
+                        <ul class="space-y-1">
+                            <li class="flex items-center gap-2 text-sm"><span
+                                    class="material-symbols-outlined text-xs text-primary">check_circle</span> Github /
+                                Bitbucket
+                            </li>
+                            <li class="flex items-center gap-2 text-sm"><span
+                                    class="material-symbols-outlined text-xs text-primary">check_circle</span> VS-Code /
+                                Jupyter
+                            </li>
+                            <li class="flex items-center gap-2 text-sm"><span
+                                    class="material-symbols-outlined text-xs text-primary">check_circle</span> Jira
+                            </li>
+                            <li class="flex items-center gap-2 text-sm"><span
+                                    class="material-symbols-outlined text-xs text-primary">check_circle</span> Heroku /
+                                MongoDB Atlas
+                            </li>
+                            <li class="flex items-center gap-2 text-sm"><span
+                                    class="material-symbols-outlined text-xs text-primary">check_circle</span> Stitch /
+                                Antigravity
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="space-y-2">
+                        <p class="text-xs font-bold text-slate-400 uppercase ml-1">Libraries</p>
+                        <ul class="space-y-1">
+                            <li class="flex items-center gap-2 text-sm"><span
+                                    class="material-symbols-outlined text-xs text-primary">label</span> Tailwind</li>
+                            <li class="flex items-center gap-2 text-sm"><span
+                                    class="material-symbols-outlined text-xs text-primary">label</span> Bootstrap</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="fixed bottom-0 left-0 right-0 z-20">
+            <div
+                class="flex gap-2 border-t border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-background-dark/95 backdrop-blur-lg px-4 pb-6 pt-2">
+                <a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors"
+                    href="developer_portfolio_homepage.html">
+                    <span class="material-symbols-outlined">home</span>
+                    <p class="text-[10px] font-medium leading-normal tracking-wide uppercase">Home</p>
+                </a>
+                <a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors"
+                    href="experience.html">
+                    <span class="material-symbols-outlined">work</span>
+                    <p class="text-[10px] font-medium leading-normal tracking-wide uppercase">Experience</p>
+                </a>
+                <a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="skills.html">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dataset</span>
+                    <p class="text-[10px] font-medium leading-normal tracking-wide uppercase">Stack</p>
+                </a>
+                <a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors"
+                    href="#">
+                    <span class="material-symbols-outlined">account_tree</span>
+                    <p class="text-[10px] font-medium leading-normal tracking-wide uppercase">Github</p>
+                </a>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

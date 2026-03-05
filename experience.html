@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Professional Experience Detail | Backend Developer</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3776ab",
+                        "background-dark": "#0a0c10",
+                        "card-dark": "#11141a",
+                        "docker-teal": "#2496ed",
+                        "python-blue": "#3776ab",
+                        "syntax-purple": "#bd93f9",
+                        "syntax-green": "#50fa7b"
+                    },
+                    fontFamily: {
+                        "sans": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    },
+                    borderRadius: { "DEFAULT": "0.375rem", "lg": "0.5rem", "xl": "1rem" },
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-background-dark text-slate-300 antialiased;
+            }
+        }
+        .timeline-line {
+            background: linear-gradient(to bottom, transparent, #1e293b 10%, #1e293b 90%, transparent);
+        }
+        .syntax-accent-python { border-left: 4px solid #3776ab; }
+        .syntax-accent-docker { border-left: 4px solid #2496ed; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="font-sans">
+    <div class="relative flex min-h-screen flex-col overflow-x-hidden">
+        <header
+            class="sticky top-0 z-50 w-full border-b border-white/5 bg-background-dark/80 backdrop-blur-xl px-6 md:px-20 py-4">
+            <div class="max-w-6xl mx-auto flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div
+                        class="bg-gradient-to-br from-python-blue to-docker-teal p-1.5 rounded-lg shadow-lg shadow-primary/20">
+                        <span class="material-symbols-outlined text-white text-2xl">terminal</span>
+                    </div>
+                    <h2 class="text-xl font-bold tracking-tight text-white font-mono">dev_portfolio</h2>
+                </div>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-medium text-slate-400 hover:text-white transition-colors"
+                        href="developer_portfolio_homepage.html">Home</a>
+                    <a class="text-sm font-medium text-white border-b-2 border-primary pb-1"
+                        href="experience.html">Experience</a>
+                    <a class="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="#">Stack</a>
+                    <a class="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="#">Github</a>
+                    <a href="Ansh Gupta-Resume.pdf" target="_blank"
+                        class="bg-white/5 hover:bg-white/10 border border-white/10 text-white px-5 py-2 rounded-lg text-sm font-semibold transition-all flex items-center gap-2">
+                        <span class="material-symbols-outlined text-sm">download</span>
+                        Resume.pdf
+                    </a>
+                </nav>
+            </div>
+        </header>
+        <main class="flex-1 max-w-4xl mx-auto w-full px-6 py-16 md:py-24">
+            <div class="mb-20 text-center md:text-left">
+                <div
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-python-blue/10 border border-python-blue/20 text-python-blue text-xs font-mono mb-6">
+                    <span class="flex h-2 w-2 rounded-full bg-python-blue animate-pulse"></span>
+                    ~/professional_history
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-6 tracking-tight">
+                    Backend Architecture <br /><span class="text-slate-500">&amp; Systems Design</span>
+                </h1>
+                <p class="text-lg text-slate-400 max-w-2xl leading-relaxed">
+                    Specializing in building resilient, high-performance backends using <span
+                        class="text-python-blue font-mono">Python</span>, <span
+                        class="text-docker-teal font-mono">FastAPI</span>, and distributed systems.
+                </p>
+            </div>
+            <div class="relative space-y-12">
+                <div class="absolute left-0 md:left-8 top-4 bottom-4 w-px timeline-line hidden md:block"></div>
+                <div class="relative pl-0 md:pl-20">
+                    <div
+                        class="absolute left-8 top-10 size-4 bg-background-dark border-2 border-python-blue rounded-full z-10 -translate-x-1/2 hidden md:block">
+                    </div>
+                    <div
+                        class="bg-card-dark border border-white/5 p-8 rounded-2xl syntax-accent-python hover:border-white/10 transition-all shadow-2xl">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                            <div>
+                                <h3 class="text-2xl font-bold text-white">Naukr.ai</h3>
+                                <div class="flex items-center gap-2 text-python-blue font-medium mt-1">
+                                    <span class="material-symbols-outlined text-sm">person</span>
+                                    <span>Senior Backend Developer</span>
+                                </div>
+                            </div>
+                            <div class="text-left md:text-right">
+                                <span class="text-sm font-mono text-slate-500 bg-white/5 px-3 py-1 rounded">Sept 2025 —
+                                    Present</span>
+                                <div class="text-xs text-slate-600 mt-2 flex items-center md:justify-end gap-1">
+                                    <span class="material-symbols-outlined text-xs">location_on</span> Remote
+                                </div>
+                            </div>
+                        </div>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex gap-4">
+                                <span class="text-python-blue font-mono text-sm shrink-0 mt-1">01</span>
+                                <p class="text-slate-300 leading-relaxed">
+                                    Engineered a scalable <span class="text-white font-medium">FastAPI
+                                        service-repository architecture</span> ensuring clear separation of concerns and
+                                    testability.
+                                </p>
+                            </li>
+                            <li class="flex gap-4">
+                                <span class="text-python-blue font-mono text-sm shrink-0 mt-1">02</span>
+                                <p class="text-slate-300 leading-relaxed">
+                                    Developed a hierarchical organization invite system leveraging <span
+                                        class="text-white font-medium">JWT and RBAC</span> for granular access control.
+                                </p>
+                            </li>
+                            <li class="flex gap-4">
+                                <span class="text-python-blue font-mono text-sm shrink-0 mt-1">03</span>
+                                <p class="text-slate-300 leading-relaxed">
+                                    Architected the <span class="text-white font-medium">'Stories' execution
+                                        framework</span> featuring asynchronous streaming for real-time processing.
+                                </p>
+                            </li>
+                            <li class="flex gap-4">
+                                <span class="text-python-blue font-mono text-sm shrink-0 mt-1">04</span>
+                                <p class="text-slate-300 leading-relaxed">
+                                    Implemented a robust <span class="text-white font-medium">Postgres-backed
+                                        maintenance mode</span> for seamless system updates without downtime.
+                                </p>
+                            </li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 pt-4 border-t border-white/5">
+                            <span
+                                class="px-2 py-1 bg-python-blue/10 text-python-blue text-[10px] font-mono border border-python-blue/20 rounded">FastAPI</span>
+                            <span
+                                class="px-2 py-1 bg-slate-500/10 text-slate-400 text-[10px] font-mono border border-white/10 rounded">PostgreSQL</span>
+                            <span
+                                class="px-2 py-1 bg-slate-500/10 text-slate-400 text-[10px] font-mono border border-white/10 rounded">JWT</span>
+                            <span
+                                class="px-2 py-1 bg-slate-500/10 text-slate-400 text-[10px] font-mono border border-white/10 rounded">AsyncIO</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative pl-0 md:pl-20">
+                    <div
+                        class="absolute left-8 top-10 size-4 bg-background-dark border-2 border-docker-teal rounded-full z-10 -translate-x-1/2 hidden md:block">
+                    </div>
+                    <div
+                        class="bg-card-dark border border-white/5 p-8 rounded-2xl syntax-accent-docker hover:border-white/10 transition-all shadow-2xl">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                            <div>
+                                <h3 class="text-2xl font-bold text-white">Solv - Standard Chartered</h3>
+                                <div class="flex items-center gap-2 text-docker-teal font-medium mt-1">
+                                    <span class="material-symbols-outlined text-sm">settings_input_component</span>
+                                    <span>Backend Engineer</span>
+                                </div>
+                            </div>
+                            <div class="text-left md:text-right">
+                                <span class="text-sm font-mono text-slate-500 bg-white/5 px-3 py-1 rounded">Aug 2024 —
+                                    Aug 2025</span>
+                                <div class="text-xs text-slate-600 mt-2 flex items-center md:justify-end gap-1">
+                                    <span class="material-symbols-outlined text-xs">location_on</span> Bengaluru, IN
+                                </div>
+                            </div>
+                        </div>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex gap-4">
+                                <span class="text-docker-teal font-mono text-sm shrink-0 mt-1">01</span>
+                                <p class="text-slate-300 leading-relaxed">
+                                    Optimized complex product discovery using <span
+                                        class="text-white font-medium">hierarchical category filtering</span>
+                                    implemented via SQLAlchemy core expressions.
+                                </p>
+                            </li>
+                            <li class="flex gap-4">
+                                <span class="text-docker-teal font-mono text-sm shrink-0 mt-1">02</span>
+                                <p class="text-slate-300 leading-relaxed">
+                                    Scaled inventory management with <span class="text-white font-medium">real-time SKU
+                                        validation using Redis</span> caching, reducing DB load by 35%.
+                                </p>
+                            </li>
+                            <li class="flex gap-4">
+                                <span class="text-docker-teal font-mono text-sm shrink-0 mt-1">03</span>
+                                <p class="text-slate-300 leading-relaxed">
+                                    Built <span class="text-white font-medium">multilingual support architecture</span>
+                                    for core services to facilitate global expansion.
+                                </p>
+                            </li>
+                            <li class="flex gap-4">
+                                <span class="text-docker-teal font-mono text-sm shrink-0 mt-1">04</span>
+                                <p class="text-slate-300 leading-relaxed">
+                                    Enhanced mobile security by integrating <span class="text-white font-medium">Google
+                                        Play Integrity API</span> within Dockerized microservices.
+                                </p>
+                            </li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 pt-4 border-t border-white/5">
+                            <span
+                                class="px-2 py-1 bg-docker-teal/10 text-docker-teal text-[10px] font-mono border border-docker-teal/20 rounded">Docker</span>
+                            <span
+                                class="px-2 py-1 bg-slate-500/10 text-slate-400 text-[10px] font-mono border border-white/10 rounded">SQLAlchemy</span>
+                            <span
+                                class="px-2 py-1 bg-slate-500/10 text-slate-400 text-[10px] font-mono border border-white/10 rounded">Redis</span>
+                            <span
+                                class="px-2 py-1 bg-slate-500/10 text-slate-400 text-[10px] font-mono border border-white/10 rounded">Security</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative pl-0 md:pl-20">
+                    <div
+                        class="absolute left-8 top-10 size-4 bg-background-dark border-2 border-slate-600 rounded-full z-10 -translate-x-1/2 hidden md:block">
+                    </div>
+                    <div
+                        class="bg-card-dark/50 border border-white/5 p-8 rounded-2xl border-l-4 border-l-slate-600 hover:border-white/10 transition-all">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+                            <div>
+                                <h3 class="text-2xl font-bold text-white">Solv - Standard Chartered</h3>
+                                <div class="flex items-center gap-2 text-slate-400 font-medium mt-1">
+                                    <span class="material-symbols-outlined text-sm">school</span>
+                                    <span>Backend Engineering Intern</span>
+                                </div>
+                            </div>
+                            <div class="text-left md:text-right">
+                                <span class="text-sm font-mono text-slate-500 bg-white/5 px-3 py-1 rounded">Feb 2024 —
+                                    Aug 2024</span>
+                                <div class="text-xs text-slate-600 mt-2 flex items-center md:justify-end gap-1">
+                                    <span class="material-symbols-outlined text-xs">location_on</span> Bengaluru, IN
+                                </div>
+                            </div>
+                        </div>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex gap-4">
+                                <span class="text-slate-500 font-mono text-sm shrink-0 mt-1">01</span>
+                                <p class="text-slate-400 leading-relaxed">
+                                    Laid the foundation for <span class="text-slate-200">multilingual
+                                        infrastructure</span> across three core service domains.
+                                </p>
+                            </li>
+                            <li class="flex gap-4">
+                                <span class="text-slate-500 font-mono text-sm shrink-0 mt-1">02</span>
+                                <p class="text-slate-400 leading-relaxed">
+                                    Contributed to a <span class="text-slate-200">high-performance payment workflow
+                                        microservice</span> utilizing FastAPI async I/O for 20% faster transaction
+                                    processing.
+                                </p>
+                            </li>
+                            <li class="flex gap-4">
+                                <span class="text-slate-500 font-mono text-sm shrink-0 mt-1">03</span>
+                                <p class="text-slate-400 leading-relaxed">
+                                    Implemented API reliability optimizations including <span
+                                        class="text-slate-200">retry logic and circuit breakers</span> for external
+                                    payment gateways.
+                                </p>
+                            </li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 pt-4 border-t border-white/5">
+                            <span
+                                class="px-2 py-1 bg-slate-500/10 text-slate-500 text-[10px] font-mono border border-white/10 rounded">Python</span>
+                            <span
+                                class="px-2 py-1 bg-slate-500/10 text-slate-500 text-[10px] font-mono border border-white/10 rounded">FastAPI</span>
+                            <span
+                                class="px-2 py-1 bg-slate-500/10 text-slate-500 text-[10px] font-mono border border-white/10 rounded">Microservices</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-32 pt-16 border-t border-white/5">
+                <p class="text-center text-[10px] font-mono text-slate-600 uppercase tracking-[0.2em] mb-12">
+                    Comprehensive Expertise</p>
+                <div
+                    class="flex flex-wrap justify-center gap-2 max-w-4xl mx-auto opacity-80 hover:opacity-100 transition-opacity">
+                    <span
+                        class="px-3 py-1 bg-python-blue/10 text-python-blue text-xs font-mono border border-python-blue/20 rounded">C++</span>
+                    <span
+                        class="px-3 py-1 bg-python-blue/10 text-python-blue text-xs font-mono border border-python-blue/20 rounded">Javascript</span>
+                    <span
+                        class="px-3 py-1 bg-python-blue/10 text-python-blue text-xs font-mono border border-python-blue/20 rounded">Python</span>
+                    <span
+                        class="px-3 py-1 bg-python-blue/10 text-python-blue text-xs font-mono border border-python-blue/20 rounded">HTML</span>
+                    <span
+                        class="px-3 py-1 bg-python-blue/10 text-python-blue text-xs font-mono border border-python-blue/20 rounded">CSS</span>
+
+                    <span
+                        class="px-3 py-1 bg-slate-500/10 text-slate-300 text-xs font-mono border border-white/10 rounded">React</span>
+                    <span
+                        class="px-3 py-1 bg-slate-500/10 text-slate-300 text-xs font-mono border border-white/10 rounded">Node</span>
+                    <span
+                        class="px-3 py-1 bg-slate-500/10 text-slate-300 text-xs font-mono border border-white/10 rounded">Express</span>
+                    <span
+                        class="px-3 py-1 bg-slate-500/10 text-slate-300 text-xs font-mono border border-white/10 rounded">Flask</span>
+                    <span
+                        class="px-3 py-1 bg-slate-500/10 text-slate-300 text-xs font-mono border border-white/10 rounded">Coroutines</span>
+                    <span
+                        class="px-3 py-1 bg-slate-500/10 text-slate-300 text-xs font-mono border border-white/10 rounded">REST-API's</span>
+                    <span
+                        class="px-3 py-1 bg-slate-500/10 text-slate-300 text-xs font-mono border border-white/10 rounded">Puppeteer</span>
+                    <span
+                        class="px-3 py-1 bg-slate-500/10 text-slate-300 text-xs font-mono border border-white/10 rounded">FastAPI</span>
+                    <span
+                        class="px-3 py-1 bg-slate-500/10 text-slate-300 text-xs font-mono border border-white/10 rounded">Langchain</span>
+                    <span
+                        class="px-3 py-1 bg-slate-500/10 text-slate-300 text-xs font-mono border border-white/10 rounded">LangGraphs</span>
+
+                    <span
+                        class="px-3 py-1 bg-docker-teal/10 text-docker-teal text-xs font-mono border border-docker-teal/20 rounded">MySQL</span>
+                    <span
+                        class="px-3 py-1 bg-docker-teal/10 text-docker-teal text-xs font-mono border border-docker-teal/20 rounded">MongoDB</span>
+                    <span
+                        class="px-3 py-1 bg-docker-teal/10 text-docker-teal text-xs font-mono border border-docker-teal/20 rounded">Postgres</span>
+                    <span
+                        class="px-3 py-1 bg-docker-teal/10 text-docker-teal text-xs font-mono border border-docker-teal/20 rounded">SQLAlchemy</span>
+
+                    <span
+                        class="px-3 py-1 bg-slate-600/20 text-slate-400 text-xs font-mono border border-slate-600/30 rounded">Github</span>
+                    <span
+                        class="px-3 py-1 bg-slate-600/20 text-slate-400 text-xs font-mono border border-slate-600/30 rounded">Bitbucket</span>
+                    <span
+                        class="px-3 py-1 bg-slate-600/20 text-slate-400 text-xs font-mono border border-slate-600/30 rounded">Jira</span>
+                    <span
+                        class="px-3 py-1 bg-slate-600/20 text-slate-400 text-xs font-mono border border-slate-600/30 rounded">Jupyter
+                        Notebooks</span>
+                    <span
+                        class="px-3 py-1 bg-slate-600/20 text-slate-400 text-xs font-mono border border-slate-600/30 rounded">VS-Code</span>
+                    <span
+                        class="px-3 py-1 bg-slate-600/20 text-slate-400 text-xs font-mono border border-slate-600/30 rounded">Heroku</span>
+                    <span
+                        class="px-3 py-1 bg-slate-600/20 text-slate-400 text-xs font-mono border border-slate-600/30 rounded">MongoDB
+                        Atlas</span>
+                    <span
+                        class="px-3 py-1 bg-slate-600/20 text-slate-400 text-xs font-mono border border-slate-600/30 rounded">Stitch</span>
+                    <span
+                        class="px-3 py-1 bg-slate-600/20 text-slate-400 text-xs font-mono border border-slate-600/30 rounded">Antigravity</span>
+
+                    <span
+                        class="px-3 py-1 bg-syntax-purple/10 text-syntax-purple text-xs font-mono border border-syntax-purple/20 rounded">Bootstrap</span>
+                    <span
+                        class="px-3 py-1 bg-syntax-purple/10 text-syntax-purple text-xs font-mono border border-syntax-purple/20 rounded">Tailwind</span>
+                </div>
+            </div>
+        </main>
+        <footer class="w-full py-12 border-t border-white/5 text-center mt-auto">
+            <div class="flex justify-center gap-6 mb-4">
+                <span
+                    class="text-slate-600 hover:text-white cursor-pointer transition-colors material-symbols-outlined">code</span>
+                <span
+                    class="text-slate-600 hover:text-white cursor-pointer transition-colors material-symbols-outlined">database</span>
+                <span
+                    class="text-slate-600 hover:text-white cursor-pointer transition-colors material-symbols-outlined">cloud</span>
+            </div>
+            <p class="text-xs font-mono text-slate-600">
+                © 2024 Built with <span class="text-python-blue">Python</span> and <span
+                    class="text-docker-teal">Docker</span>
+            </p>
+        </footer>
+    </div>
+
+</body>
+
+</html>
