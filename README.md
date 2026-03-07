@@ -41,7 +41,7 @@ Then open: [http://localhost:8000/html/developer_portfolio_homepage.html](http:/
 | Page | Description |
 |------|-------------|
 | **Home** | Hero section with profile photo, intro bio, and tech stack badges |
-| **Experience** | Internship timeline at Solv & Celebal Technologies |
+| **Experience** | Internship timeline at Solv & Naukr.AI |
 | **Projects** | aishell · OneFootball DFS Summarizer · Movie-Recommender |
 | **Stack** | Languages, Frameworks, Databases, Tools & Libraries |
 
