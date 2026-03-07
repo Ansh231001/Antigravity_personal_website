@@ -33,6 +33,48 @@
         }
     </script>
     <title>Ansh Gupta - Backend Engineer</title>
+    <style>
+        /* Page transition */
+        body {
+            animation: pageIn 0.4s ease both;
+        }
+
+        @keyframes pageIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-out {
+            animation: pageOut 0.3s ease forwards !important;
+        }
+
+        @keyframes pageOut {
+            to {
+                opacity: 0;
+                transform: translateY(-8px);
+            }
+        }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('a[href]').forEach(function (link) {
+                const href = link.getAttribute('href');
+                if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto') || link.target === '_blank') return;
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.body.classList.add('fade-out');
+                    setTimeout(function () { window.location.href = href; }, 280);
+                });
+            });
+        });
+    </script>
 </head>
 
 <body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
@@ -45,7 +87,7 @@
                         <span class="material-symbols-outlined">terminal</span>
                     </div>
                     <span
-                        class="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-100">DevPortfolio</span>
+                        class="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Ansh Gupta</span>
                 </div>
                 <nav class="hidden md:flex items-center gap-10">
                     <a class="text-sm font-medium hover:text-primary transition-colors"
@@ -53,17 +95,18 @@
                     <a class="text-sm font-medium hover:text-primary transition-colors"
                         href="projects.html">Projects</a>
                     <a class="text-sm font-medium hover:text-primary transition-colors" href="skills.html">Stack</a>
-                    <a class="text-sm font-medium hover:text-primary transition-colors" href="#">Contact</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors"
+                        href="https://github.com/Ansh231001" target="_blank">Github</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors"
+                        href="https://www.linkedin.com/in/ansh-gupta-b9956a208/" target="_blank">LinkedIn</a>
                 </nav>
                 <div class="flex items-center gap-4">
                     <button
                         class="hidden sm:flex h-10 items-center justify-center rounded-lg bg-primary px-6 text-sm font-bold text-white transition-all hover:bg-primary/90">
                         Hire Me
                     </button>
-                    <div class="h-10 w-10 rounded-full bg-slate-200 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 bg-cover bg-center"
-                        data-alt="Developer professional portrait thumbnail"
-                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAGVhdxXXR5Nda8Bc2CWptmIm3TNt60fDSyq64qWfD_AB0aczwADWnWH3b2jResrdGrTH0sDaYLejylv7rY9ZuC1azmidiQ8JOcW-Sls6glJNJgphEbj9_o3yJ5TSjqcN8GvFcO8jxjdvIAFknVx4o1BQLLN_HYtTDvJ9BHxUv1-IUcSPnfWj8bdAnJFOXt9QPsttFHVOdbqKZ4MIvi0vpWbdDo_VSTNGLAPW5IZuoyfoktsaDWb99mCR4sDXQ_qQQCAS8O3rhR7Po')">
-                    </div>
+                    <img src="images/profile.jpg" alt="Ansh Gupta"
+                        class="h-10 w-10 rounded-full border-2 border-primary/40 object-cover" />
                 </div>
             </div>
         </header>
@@ -98,37 +141,24 @@
                                 class="flex h-14 min-w-[180px] items-center justify-center rounded-xl bg-primary px-8 text-base font-bold text-slate-900 transition-all hover:scale-105 active:scale-95 shadow-lg shadow-primary/25">
                                 View My Work
                             </a>
-                            <a href="Ansh Gupta-Resume.pdf" target="_blank"
+                            <a href="images/Ansh Gupta-Resume.pdf" target="_blank"
                                 class="flex h-14 min-w-[180px] items-center justify-center rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-8 text-base font-bold text-slate-900 dark:text-white transition-all hover:bg-slate-50 dark:hover:bg-slate-700">
                                 Download Resume
                             </a>
                         </div>
                     </div>
-                    <div class="relative group">
+                    <div class="relative group flex justify-center lg:justify-end">
                         <div
-                            class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-primary to-blue-400 opacity-25 blur transition duration-1000 group-hover:opacity-40">
+                            class="absolute -inset-2 rounded-3xl bg-gradient-to-r from-primary/40 to-blue-400/30 opacity-30 blur-xl transition duration-1000 group-hover:opacity-60">
                         </div>
                         <div
-                            class="relative flex flex-col gap-4 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-900/50 p-6 backdrop-blur-xl">
-                            <div class="flex items-center gap-2 border-b border-slate-200 dark:border-slate-800 pb-4">
-                                <div class="h-3 w-3 rounded-full bg-red-500"></div>
-                                <div class="h-3 w-3 rounded-full bg-amber-500"></div>
-                                <div class="h-3 w-3 rounded-full bg-emerald-500"></div>
-                                <span class="ml-4 text-xs font-mono text-slate-500">main.py</span>
-                            </div>
-                            <div class="font-mono text-sm leading-relaxed">
-                                <p class="text-purple-400">from</p>
-                                <p class="inline text-slate-300">fastapi</p>
-                                <p class="inline text-purple-400">import</p>
-                                <p class="inline text-slate-300">FastAPI</p>
-                                <p class="mt-2 text-slate-500"># Initializing the engine</p>
-                                <p class="text-slate-300">app = FastAPI()</p>
-                                <p class="mt-4 text-primary">@app.get("/")</p>
-                                <p class="text-blue-400">async def</p>
-                                <p class="inline text-yellow-200">root</p>
-                                <p class="inline text-slate-300">():</p>
-                                <p class="ml-4 text-purple-400">return</p>
-                                <p class="inline text-emerald-400">{"status": "scalable"}</p>
+                            class="relative rounded-3xl overflow-hidden border-2 border-primary/20 shadow-2xl shadow-primary/10 max-w-sm w-full">
+                            <img src="images/profile.jpg" alt="Ansh Gupta - Backend Engineer"
+                                class="w-full object-cover object-top" style="max-height: 480px;" />
+                            <div
+                                class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-slate-900/90 to-transparent p-6">
+                                <p class="text-white font-bold text-lg tracking-tight">Ansh Gupta</p>
+                                <p class="text-primary text-sm font-mono">Backend Developer @ Solv</p>
                             </div>
                         </div>
                     </div>

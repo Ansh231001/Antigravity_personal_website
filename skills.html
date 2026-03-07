@@ -1,260 +1,650 @@
 <!DOCTYPE html>
-
-<html class="dark" lang="en">
+<html lang="en">
 
 <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Tech Stack &amp; Skills Breakdown</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+    <title>Stack & Skills | Dev Portfolio</title>
+    <meta name="description" content="Tech Stack and Skills of Ansh Gupta - Backend Software Developer." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
         rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
         rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-        rel="stylesheet" />
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#195de6",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#111621",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
-                },
-            },
-        }
-    </script>
     <style>
-        .skill-glow:hover {
-            box-shadow: 0 0 15px rgba(25, 93, 230, 0.3);
-            border-color: rgba(25, 93, 230, 0.5);
+        :root {
+            --primary: #25f4f4;
+            --bg-dark: #080f0f;
+            --card-dark: #0d1a1a;
+            --border: rgba(255, 255, 255, 0.06);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
         }
 
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: var(--bg-dark);
+            color: #e2e8f0;
+            min-height: 100vh;
+        }
+
+        /* ── HEADER ── */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(8, 15, 15, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 36px;
+            height: 36px;
+            background: rgba(37, 244, 244, 0.1);
+            border: 1px solid rgba(37, 244, 244, 0.2);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 18px;
+        }
+
+        .logo h2 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #fff;
+            font-family: monospace;
+            letter-spacing: -0.02em;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        nav a {
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: #94a3b8;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        nav a.active {
+            color: var(--primary);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 2px;
+        }
+
+        .nav-resume {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #fff !important;
+            padding: 0.5rem 1.25rem;
+            border-radius: 8px;
+            font-weight: 600 !important;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            transition: background 0.2s !important;
+        }
+
+        .nav-resume:hover {
+            background: rgba(255, 255, 255, 0.1) !important;
+        }
+
+        /* ── HERO ── */
+        .hero {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 5rem 2rem 3rem;
+        }
+
+        .hero-label {
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: #475569;
+            margin-bottom: 1rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            color: #fff;
+            margin-bottom: 1rem;
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+        }
+
+        .hero p {
+            font-size: 1rem;
+            color: #64748b;
+            max-width: 540px;
+            line-height: 1.7;
+        }
+
+        /* ── MAIN CONTENT ── */
+        .content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 2rem 6rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .content-full {
+            grid-column: 1 / -1;
+        }
+
+        /* ── SECTION CARD ── */
+        .section-card {
+            background: var(--card-dark);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: border-color 0.3s;
+        }
+
+        .section-card:hover {
+            border-color: rgba(37, 244, 244, 0.2);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-header .material-symbols-outlined {
+            color: var(--primary);
+            font-size: 1.3rem;
+        }
+
+        .section-header h2 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: -0.01em;
+        }
+
+        /* ── LANGUAGE PILLS ── */
+        .lang-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.625rem;
+        }
+
+        .lang-pill {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.4rem 0.875rem 0.4rem 0.625rem;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #cbd5e1;
+            transition: border-color 0.2s, background 0.2s;
+            cursor: default;
+        }
+
+        .lang-pill:hover {
+            border-color: rgba(37, 244, 244, 0.35);
+            background: rgba(37, 244, 244, 0.05);
+            color: #fff;
+        }
+
+        .lang-pill .material-symbols-outlined {
+            font-size: 1rem;
+        }
+
+        /* ── FRAMEWORK GRID ── */
+        .framework-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .framework-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 0.875rem;
+            transition: border-color 0.2s;
+        }
+
+        .framework-card:hover {
+            border-color: rgba(37, 244, 244, 0.3);
+        }
+
+        .framework-card .fw-name {
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.2rem;
+            font-family: monospace;
+        }
+
+        .framework-card .fw-desc {
+            font-size: 0.8rem;
+            color: #64748b;
+        }
+
+        .badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .badge {
+            padding: 0.25rem 0.65rem;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            font-size: 0.72rem;
+            font-weight: 500;
+            color: #94a3b8;
+            font-family: monospace;
+        }
+
+        /* ── DATABASE ── */
+        .db-featured {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1rem 1.25rem;
+            background: linear-gradient(90deg, rgba(37, 244, 244, 0.06), transparent);
+            border: 1px solid rgba(37, 244, 244, 0.15);
+            border-radius: 12px;
+            margin-bottom: 1rem;
+        }
+
+        .db-featured-left {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .db-featured-left .material-symbols-outlined {
+            color: var(--primary);
+        }
+
+        .db-featured-left .label {
+            font-size: 0.875rem;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .db-featured-left .sub {
+            font-size: 0.7rem;
+            color: #64748b;
+        }
+
+        .db-bar {
+            width: 64px;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 99px;
+            overflow: hidden;
+        }
+
+        .db-bar-fill {
+            height: 100%;
+            background: var(--primary);
+            border-radius: 99px;
+        }
+
+        .db-mini-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.6rem;
+        }
+
+        .db-mini {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 0.6rem;
+            text-align: center;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: #94a3b8;
+            font-family: monospace;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        .db-mini:hover {
+            border-color: rgba(37, 244, 244, 0.3);
+            color: var(--primary);
+        }
+
+        /* ── TOOLS ── */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .tools-col p.label {
+            font-size: 0.65rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: #475569;
+            margin-bottom: 0.75rem;
+        }
+
+        .tools-col ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .tools-col li {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        .tools-col li .material-symbols-outlined {
+            font-size: 0.9rem;
+            color: var(--primary);
+        }
+
+        /* ── FOOTER ── */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 2.5rem;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 0.75rem;
+            color: #334155;
+            font-family: monospace;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 900px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+
+            .content-full {
+                grid-column: auto;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                display: none;
+            }
+
+            .hero {
+                padding: 3rem 1.25rem 2rem;
+            }
+
+            .content {
+                padding: 1.5rem 1.25rem 4rem;
+            }
+
+            .framework-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tools-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
     <style>
+        /* Page transition */
         body {
-            min-height: max(884px, 100dvh);
+            animation: pageIn 0.4s ease both;
+        }
+
+        @keyframes pageIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-out {
+            animation: pageOut 0.3s ease forwards !important;
+        }
+
+        @keyframes pageOut {
+            to {
+                opacity: 0;
+                transform: translateY(-8px);
+            }
         }
     </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('a[href]').forEach(function (link) {
+                const href = link.getAttribute('href');
+                if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto') || link.target === '_blank') return;
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.body.classList.add('fade-out');
+                    setTimeout(function () { window.location.href = href; }, 280);
+                });
+            });
+        });
+    </script>
 </head>
 
-<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
-    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
-        <header
-            class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 border-b border-slate-200 dark:border-slate-800 justify-between">
-            <div class="flex items-center gap-3">
-                <div class="text-primary flex size-10 items-center justify-center rounded-lg bg-primary/10">
+<body>
+
+    <header>
+        <div class="header-inner">
+            <a class="logo" href="developer_portfolio_homepage.html">
+                <div class="logo-icon">
                     <span class="material-symbols-outlined">terminal</span>
                 </div>
-                <div>
-                    <h1 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight">Stack
-                        &amp; Skills</h1>
-                    <p class="text-xs text-slate-500 dark:text-slate-400">Backend Specialist</p>
+                <h2>Ansh Gupta</h2>
+            </a>
+            <nav>
+                <a href="developer_portfolio_homepage.html">Home</a>
+                <a href="experience.html">Experience</a>
+                <a href="projects.html">Projects</a>
+                <a href="skills.html" class="active">Stack</a>
+                <a href="https://github.com/Ansh231001" target="_blank">Github</a>
+                <a href="https://www.linkedin.com/in/ansh-gupta-b9956a208/" target="_blank">LinkedIn</a>
+                <a href="images/Ansh Gupta-Resume.pdf" target="_blank" class="nav-resume">
+                    <span class="material-symbols-outlined" style="font-size:16px;">download</span>
+                    Resume.pdf
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <p class="hero-label">// Technical Arsenal</p>
+        <h1>Stack &amp; <span>Skills</span></h1>
+        <p>Languages, frameworks, databases and tools I use to build high-performance backend systems and full-stack
+            solutions.</p>
+    </section>
+
+    <div class="content">
+
+        <!-- Languages -->
+        <div class="section-card">
+            <div class="section-header">
+                <span class="material-symbols-outlined">code</span>
+                <h2>Languages</h2>
+            </div>
+            <div class="lang-grid">
+                <div class="lang-pill">
+                    <span class="material-symbols-outlined" style="color:#4b8bbe;">terminal</span>
+                    Python
+                </div>
+                <div class="lang-pill">
+                    <span class="material-symbols-outlined" style="color:#f0db4f;">javascript</span>
+                    Javascript
+                </div>
+                <div class="lang-pill">
+                    <span class="material-symbols-outlined" style="color:#6295cb;">settings_ethernet</span>
+                    C++
+                </div>
+                <div class="lang-pill">
+                    <span class="material-symbols-outlined" style="color:#e44d26;">html</span>
+                    HTML
+                </div>
+                <div class="lang-pill">
+                    <span class="material-symbols-outlined" style="color:#264de4;">css</span>
+                    CSS
                 </div>
             </div>
-            <div class="flex items-center gap-2">
-                <button
-                    class="flex size-10 cursor-pointer items-center justify-center rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
-                    <span class="material-symbols-outlined">search</span>
-                </button>
-                <button
-                    class="flex size-10 cursor-pointer items-center justify-center rounded-lg bg-primary text-white">
-                    <span class="material-symbols-outlined">share</span>
-                </button>
+        </div>
+
+        <!-- Databases -->
+        <div class="section-card">
+            <div class="section-header">
+                <span class="material-symbols-outlined">database</span>
+                <h2>Databases &amp; ORM</h2>
             </div>
-        </header>
-        <main class="flex-1 px-4 pb-24 pt-6 space-y-8">
-            <section>
-                <div class="flex items-center gap-2 mb-4">
-                    <span class="material-symbols-outlined text-primary">code</span>
-                    <h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Languages</h2>
-                </div>
-                <div class="flex flex-wrap gap-2">
-                    <div
-                        class="skill-glow flex h-10 items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 pl-3 pr-4 transition-all">
-                        <span class="material-symbols-outlined text-blue-400 text-[20px]">terminal</span>
-                        <p class="text-sm font-medium">Python</p>
-                    </div>
-                    <div
-                        class="skill-glow flex h-10 items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 pl-3 pr-4 transition-all">
-                        <span class="material-symbols-outlined text-yellow-500 text-[20px]">javascript</span>
-                        <p class="text-sm font-medium">Javascript</p>
-                    </div>
-                    <div
-                        class="skill-glow flex h-10 items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 pl-3 pr-4 transition-all">
-                        <span class="material-symbols-outlined text-blue-600 text-[20px]">settings_ethernet</span>
-                        <p class="text-sm font-medium">C++</p>
-                    </div>
-                    <div
-                        class="skill-glow flex h-10 items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 pl-3 pr-4 transition-all">
-                        <span class="material-symbols-outlined text-orange-500 text-[20px]">html</span>
-                        <p class="text-sm font-medium">HTML</p>
-                    </div>
-                    <div
-                        class="skill-glow flex h-10 items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 pl-3 pr-4 transition-all">
-                        <span class="material-symbols-outlined text-blue-500 text-[20px]">css</span>
-                        <p class="text-sm font-medium">CSS</p>
+            <div class="db-featured">
+                <div class="db-featured-left">
+                    <span class="material-symbols-outlined">storage</span>
+                    <div>
+                        <p class="label">Postgres</p>
+                        <p class="sub">Relational Primary</p>
                     </div>
                 </div>
-            </section>
-            <section>
-                <div class="flex items-center gap-2 mb-4">
-                    <span class="material-symbols-outlined text-primary">layers</span>
-                    <h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Frameworks &amp;
-                        Architectures</h2>
+                <div class="db-bar">
+                    <div class="db-bar-fill" style="width:90%"></div>
                 </div>
-                <div class="grid grid-cols-2 gap-3">
-                    <div
-                        class="flex flex-col gap-1 p-3 rounded-xl bg-slate-100 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800">
-                        <span class="text-primary font-bold text-xs uppercase tracking-wider">FastAPI</span>
-                        <p class="text-sm font-medium">High performance API</p>
-                    </div>
-                    <div
-                        class="flex flex-col gap-1 p-3 rounded-xl bg-slate-100 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800">
-                        <span class="text-primary font-bold text-xs uppercase tracking-wider">React</span>
-                        <p class="text-sm font-medium">UI Library</p>
-                    </div>
-                    <div
-                        class="flex flex-col gap-1 p-3 rounded-xl bg-slate-100 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800">
-                        <span class="text-primary font-bold text-xs uppercase tracking-wider">LangChain</span>
-                        <p class="text-sm font-medium">LLM Orchestration</p>
-                    </div>
-                    <div
-                        class="flex flex-col gap-1 p-3 rounded-xl bg-slate-100 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-800">
-                        <span class="text-primary font-bold text-xs uppercase tracking-wider">Node.js</span>
-                        <p class="text-sm font-medium">Runtime</p>
-                    </div>
-                </div>
-                <div class="flex flex-wrap gap-2 mt-3">
-                    <span
-                        class="px-3 py-1 bg-slate-200 dark:bg-slate-800 rounded-full text-xs font-medium">Express</span>
-                    <span class="px-3 py-1 bg-slate-200 dark:bg-slate-800 rounded-full text-xs font-medium">Flask</span>
-                    <span
-                        class="px-3 py-1 bg-slate-200 dark:bg-slate-800 rounded-full text-xs font-medium">Coroutines</span>
-                    <span
-                        class="px-3 py-1 bg-slate-200 dark:bg-slate-800 rounded-full text-xs font-medium">REST-API's</span>
-                    <span
-                        class="px-3 py-1 bg-slate-200 dark:bg-slate-800 rounded-full text-xs font-medium">Puppeteer</span>
-                    <span
-                        class="px-3 py-1 bg-slate-200 dark:bg-slate-800 rounded-full text-xs font-medium">LangGraphs</span>
-                </div>
-            </section>
-            <section>
-                <div class="flex items-center gap-2 mb-4">
-                    <span class="material-symbols-outlined text-primary">database</span>
-                    <h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Databases &amp; ORM
-                    </h2>
-                </div>
-                <div class="space-y-3">
-                    <div
-                        class="flex items-center justify-between p-4 rounded-xl bg-gradient-to-r from-primary/10 to-transparent border border-primary/20">
-                        <div class="flex items-center gap-3">
-                            <span class="material-symbols-outlined text-primary">storage</span>
-                            <div>
-                                <p class="text-sm font-bold">Postgres</p>
-                                <p class="text-xs text-slate-500">Relational Primary</p>
-                            </div>
-                        </div>
-                        <div class="h-1.5 w-16 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
-                            <div class="h-full bg-primary w-[90%]"></div>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-3 gap-2">
-                        <div
-                            class="p-3 text-center rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-800">
-                            <p class="text-xs font-bold">MySQL</p>
-                        </div>
-                        <div
-                            class="p-3 text-center rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-800">
-                            <p class="text-xs font-bold">MongoDB</p>
-                        </div>
-                        <div
-                            class="p-3 text-center rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-800">
-                            <p class="text-xs font-bold">SQLAlchemy</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section>
-                <div class="flex items-center gap-2 mb-4">
-                    <span class="material-symbols-outlined text-primary">build</span>
-                    <h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Tools &amp;
-                        Libraries</h2>
-                </div>
-                <div class="grid grid-cols-2 gap-4">
-                    <div class="space-y-2">
-                        <p class="text-xs font-bold text-slate-400 uppercase ml-1">Tools</p>
-                        <ul class="space-y-1">
-                            <li class="flex items-center gap-2 text-sm"><span
-                                    class="material-symbols-outlined text-xs text-primary">check_circle</span> Github /
-                                Bitbucket
-                            </li>
-                            <li class="flex items-center gap-2 text-sm"><span
-                                    class="material-symbols-outlined text-xs text-primary">check_circle</span> VS-Code /
-                                Jupyter
-                            </li>
-                            <li class="flex items-center gap-2 text-sm"><span
-                                    class="material-symbols-outlined text-xs text-primary">check_circle</span> Jira
-                            </li>
-                            <li class="flex items-center gap-2 text-sm"><span
-                                    class="material-symbols-outlined text-xs text-primary">check_circle</span> Heroku /
-                                MongoDB Atlas
-                            </li>
-                            <li class="flex items-center gap-2 text-sm"><span
-                                    class="material-symbols-outlined text-xs text-primary">check_circle</span> Stitch /
-                                Antigravity
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="space-y-2">
-                        <p class="text-xs font-bold text-slate-400 uppercase ml-1">Libraries</p>
-                        <ul class="space-y-1">
-                            <li class="flex items-center gap-2 text-sm"><span
-                                    class="material-symbols-outlined text-xs text-primary">label</span> Tailwind</li>
-                            <li class="flex items-center gap-2 text-sm"><span
-                                    class="material-symbols-outlined text-xs text-primary">label</span> Bootstrap</li>
-                        </ul>
-                    </div>
-                </div>
-            </section>
-        </main>
-        <footer class="fixed bottom-0 left-0 right-0 z-20">
-            <div
-                class="flex gap-2 border-t border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-background-dark/95 backdrop-blur-lg px-4 pb-6 pt-2">
-                <a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors"
-                    href="developer_portfolio_homepage.html">
-                    <span class="material-symbols-outlined">home</span>
-                    <p class="text-[10px] font-medium leading-normal tracking-wide uppercase">Home</p>
-                </a>
-                <a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors"
-                    href="experience.html">
-                    <span class="material-symbols-outlined">work</span>
-                    <p class="text-[10px] font-medium leading-normal tracking-wide uppercase">Experience</p>
-                </a>
-                <a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="skills.html">
-                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dataset</span>
-                    <p class="text-[10px] font-medium leading-normal tracking-wide uppercase">Stack</p>
-                </a>
-                <a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors"
-                    href="#">
-                    <span class="material-symbols-outlined">account_tree</span>
-                    <p class="text-[10px] font-medium leading-normal tracking-wide uppercase">Github</p>
-                </a>
             </div>
-        </footer>
+            <div class="db-mini-grid">
+                <div class="db-mini">MySQL</div>
+                <div class="db-mini">MongoDB</div>
+                <div class="db-mini">SQLAlchemy</div>
+            </div>
+        </div>
+
+        <!-- Frameworks (full width) -->
+        <div class="section-card content-full">
+            <div class="section-header">
+                <span class="material-symbols-outlined">layers</span>
+                <h2>Frameworks &amp; Architectures</h2>
+            </div>
+            <div class="framework-grid">
+                <div class="framework-card">
+                    <p class="fw-name">FastAPI</p>
+                    <p class="fw-desc">High-performance async API framework</p>
+                </div>
+                <div class="framework-card">
+                    <p class="fw-name">LangChain / LangGraphs</p>
+                    <p class="fw-desc">LLM orchestration &amp; agent graphs</p>
+                </div>
+                <div class="framework-card">
+                    <p class="fw-name">React</p>
+                    <p class="fw-desc">Component-based UI library</p>
+                </div>
+                <div class="framework-card">
+                    <p class="fw-name">Node.js / Express</p>
+                    <p class="fw-desc">Server-side JS runtime &amp; framework</p>
+                </div>
+            </div>
+            <div class="badge-row">
+                <span class="badge">Flask</span>
+                <span class="badge">Coroutines</span>
+                <span class="badge">REST-API's</span>
+                <span class="badge">Puppeteer</span>
+            </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="section-card">
+            <div class="section-header">
+                <span class="material-symbols-outlined">build</span>
+                <h2>Tools</h2>
+            </div>
+            <div class="tools-col">
+                <ul>
+                    <li><span class="material-symbols-outlined">check_circle</span> Github / Bitbucket</li>
+                    <li><span class="material-symbols-outlined">check_circle</span> VS-Code / Jupyter Notebooks</li>
+                    <li><span class="material-symbols-outlined">check_circle</span> Jira</li>
+                    <li><span class="material-symbols-outlined">check_circle</span> Heroku / MongoDB Atlas</li>
+                    <li><span class="material-symbols-outlined">check_circle</span> Stitch / Antigravity</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Libraries -->
+        <div class="section-card">
+            <div class="section-header">
+                <span class="material-symbols-outlined">library_books</span>
+                <h2>Libraries</h2>
+            </div>
+            <div class="tools-col">
+                <ul>
+                    <li><span class="material-symbols-outlined">label</span> Tailwind CSS</li>
+                    <li><span class="material-symbols-outlined">label</span> Bootstrap</li>
+                </ul>
+            </div>
+        </div>
+
     </div>
+
+    <footer>
+        <p>Backend Specialist &mdash; <a href="developer_portfolio_homepage.html">dev_portfolio</a></p>
+    </footer>
+
 </body>
 
 </html>

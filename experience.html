@@ -50,6 +50,48 @@
             font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
         }
     </style>
+    <style>
+        /* Page transition */
+        body {
+            animation: pageIn 0.4s ease both;
+        }
+
+        @keyframes pageIn {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-out {
+            animation: pageOut 0.3s ease forwards !important;
+        }
+
+        @keyframes pageOut {
+            to {
+                opacity: 0;
+                transform: translateY(-8px);
+            }
+        }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('a[href]').forEach(function (link) {
+                const href = link.getAttribute('href');
+                if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto') || link.target === '_blank') return;
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.body.classList.add('fade-out');
+                    setTimeout(function () { window.location.href = href; }, 280);
+                });
+            });
+        });
+    </script>
 </head>
 
 <body class="font-sans">
@@ -62,7 +104,7 @@
                         class="bg-gradient-to-br from-python-blue to-docker-teal p-1.5 rounded-lg shadow-lg shadow-primary/20">
                         <span class="material-symbols-outlined text-white text-2xl">terminal</span>
                     </div>
-                    <h2 class="text-xl font-bold tracking-tight text-white font-mono">dev_portfolio</h2>
+                    <h2 class="text-xl font-bold tracking-tight text-white font-mono">Ansh Gupta</h2>
                 </div>
                 <nav class="hidden md:flex items-center gap-8">
                     <a class="text-sm font-medium text-slate-400 hover:text-white transition-colors"
@@ -75,7 +117,9 @@
                         href="skills.html">Stack</a>
                     <a class="text-sm font-medium text-slate-400 hover:text-white transition-colors"
                         href="https://github.com/Ansh231001" target="_blank">Github</a>
-                    <a href="Ansh Gupta-Resume.pdf" target="_blank"
+                    <a class="text-sm font-medium text-slate-400 hover:text-white transition-colors"
+                        href="https://www.linkedin.com/in/ansh-gupta-b9956a208/" target="_blank">LinkedIn</a>
+                    <a href="images/Ansh Gupta-Resume.pdf" target="_blank"
                         class="bg-white/5 hover:bg-white/10 border border-white/10 text-white px-5 py-2 rounded-lg text-sm font-semibold transition-all flex items-center gap-2">
                         <span class="material-symbols-outlined text-sm">download</span>
                         Resume.pdf
@@ -184,7 +228,7 @@
                                 <span class="text-sm font-mono text-slate-500 bg-white/5 px-3 py-1 rounded">Aug 2024 —
                                     Aug 2025</span>
                                 <div class="text-xs text-slate-600 mt-2 flex items-center md:justify-end gap-1">
-                                    <span class="material-symbols-outlined text-xs">location_on</span> Bengaluru, IN
+                                    <span class="material-symbols-outlined text-xs">location_on</span> Noida, IN
                                 </div>
                             </div>
                         </div>
@@ -249,7 +293,7 @@
                                 <span class="text-sm font-mono text-slate-500 bg-white/5 px-3 py-1 rounded">Feb 2024 —
                                     Aug 2024</span>
                                 <div class="text-xs text-slate-600 mt-2 flex items-center md:justify-end gap-1">
-                                    <span class="material-symbols-outlined text-xs">location_on</span> Bengaluru, IN
+                                    <span class="material-symbols-outlined text-xs">location_on</span> Noida, IN
                                 </div>
                             </div>
                         </div>
